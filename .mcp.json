@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "cheerful": { "type": "http", "url": "https://mcp.cheerful.ai/mcp" }
+  }
+}

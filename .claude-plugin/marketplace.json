@@ -1,0 +1,17 @@
+{
+  "name": "cheerful-ai",
+  "owner": {
+    "name": "Cheerful",
+    "url": "https://www.cheerful.ai"
+  },
+  "metadata": {
+    "description": "Claude skills for influencer marketing by Cheerful: discovery, outreach, gifting, briefs, FTC checks and post tracking, with the Cheerful connector."
+  },
+  "plugins": [
+    {
+      "name": "cheerful",
+      "source": "./",
+      "description": "Claude skills for influencer marketing, with the Cheerful connector."
+    }
+  ]
+}

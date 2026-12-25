@@ -1,0 +1,4 @@
+# Raw eval runs (transcripts and reports) stay local
+evals/results/
+node_modules/
+.DS_Store
