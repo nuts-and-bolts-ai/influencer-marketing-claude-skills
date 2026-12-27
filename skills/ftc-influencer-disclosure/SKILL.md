@@ -1,6 +1,6 @@
 ---
 name: ftc-influencer-disclosure
-description: "Check influencer content for FTC disclosure: whether a gifted or sponsored post needs a disclosure, where it must appear, and which wording works on Instagram, TikTok and YouTube. Not legal advice. Use when someone asks about FTC rules for influencers, #ad or #gifted, disclosing free product, or reviewing a caption before it goes live."
+description: "Check influencer content for FTC disclosure: whether a gifted or sponsored post needs a disclosure, where it must appear, and which wording is clear enough, with one standard for every platform. US rules only. Not legal advice. Use when someone asks about FTC rules for influencers, #ad or #gifted, disclosing free product, or reviewing a caption before it goes live."
 license: MIT
 metadata:
   author: Cheerful
