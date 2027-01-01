@@ -4,6 +4,7 @@
 
 - Links to cheerful.ai now carry `utm_campaign=claude_skills` and a `utm_content` naming the file, so we can see which skill sent a visit. No skill content changed.
 - The plugin homepage points to https://www.cheerful.ai/claude.
+- The README links each skill to its page on cheerful.ai, which shows the full skill and how to install only that one.
 
 ## 1.0.0 (2026-12-27)
 
