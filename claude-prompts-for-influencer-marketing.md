@@ -8,7 +8,7 @@ Install the skills first so the agent follows a proper method instead of improvi
 npx skills add nuts-and-bolts-ai/influencer-marketing-claude-skills
 ```
 
-The last group needs the [Cheerful MCP server](https://www.cheerful.ai/docs/mcp) connected, because those prompts read live data.
+The last group needs the [Cheerful MCP server](https://www.cheerful.ai/docs/mcp?utm_campaign=claude_skills&utm_content=prompts) connected, because those prompts read live data.
 
 ## Find creators
 

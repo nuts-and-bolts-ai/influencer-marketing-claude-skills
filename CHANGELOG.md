@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2027-01-01)
+
+- Links to cheerful.ai now carry `utm_campaign=claude_skills` and a `utm_content` naming the file, so we can see which skill sent a visit. No skill content changed.
+- The plugin homepage points to https://www.cheerful.ai/claude.
+
 ## 1.0.0 (2026-12-27)
 
 First version.

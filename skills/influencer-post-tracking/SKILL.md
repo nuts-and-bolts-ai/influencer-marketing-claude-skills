@@ -119,7 +119,7 @@ Mark coordination cost as an estimate, and mark the ROI as partial until week si
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-post-tracking
 
 1. Call `campaign_content` with `campaign_id` for one campaign, or leave it out for every campaign. Set `platform`, `posted_from` and `posted_to` (ISO dates, inclusive), `sort` (`most_viewed`, `most_liked`, or `desc` for newest first), and `limit` (1 to 50).
 2. Read `total` before you read the rows. `total` can be larger than the posts you were shown. Say so, and narrow by `posted_from` and `posted_to`, or by `platform`, to reach the rest.
@@ -142,7 +142,7 @@ These steps apply only if the Cheerful tools are available. If they are not, ski
 
 ## Sources
 
-- https://www.cheerful.ai/blog/how-to-know-if-an-influencer-actually-posted
-- https://www.cheerful.ai/docs/guides/track-a-gifting-campaign-from-shipment-to-roi
-- https://www.cheerful.ai/blog/how-to-measure-influencer-gifting-roi
-- https://www.cheerful.ai/docs/mcp/tools
+- [cheerful.ai/blog/how-to-know-if-an-influencer-actually-posted](https://www.cheerful.ai/blog/how-to-know-if-an-influencer-actually-posted?utm_campaign=claude_skills&utm_content=influencer-post-tracking)
+- [cheerful.ai/docs/guides/track-a-gifting-campaign-from-shipment-to-roi](https://www.cheerful.ai/docs/guides/track-a-gifting-campaign-from-shipment-to-roi?utm_campaign=claude_skills&utm_content=influencer-post-tracking)
+- [cheerful.ai/blog/how-to-measure-influencer-gifting-roi](https://www.cheerful.ai/blog/how-to-measure-influencer-gifting-roi?utm_campaign=claude_skills&utm_content=influencer-post-tracking)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-post-tracking)

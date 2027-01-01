@@ -157,7 +157,7 @@ Reply to "What is your rate?":
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available; if they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available; if they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-outreach
 
 - Say before you start: the steps below are free until the user launches. Launching spends credits for each email drafted to a new recipient, plus email lookups for creators with no email. Creator search also spends credits, so say so before any search runs.
 - The agent never sends. Do not call `campaign_send`. Only the user clicking **Confirm & send** on the launch card sends the campaign. A typed "yes, send it" does not.
@@ -193,11 +193,11 @@ Traps:
 
 ## Sources
 
-- https://www.cheerful.ai/blog/influencer-outreach
-- https://www.cheerful.ai/blog/influencer-outreach-response-rates
-- https://www.cheerful.ai/docs/guides/run-influencer-outreach-from-your-own-gmail
-- https://www.cheerful.ai/docs/guides/is-it-safe-to-send-influencer-outreach-from-gmail
-- https://www.cheerful.ai/docs/guides/reply-to-influencer-emails-automatically
-- https://www.cheerful.ai/features/outreach
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/blog/influencer-outreach](https://www.cheerful.ai/blog/influencer-outreach?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/blog/influencer-outreach-response-rates](https://www.cheerful.ai/blog/influencer-outreach-response-rates?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/docs/guides/run-influencer-outreach-from-your-own-gmail](https://www.cheerful.ai/docs/guides/run-influencer-outreach-from-your-own-gmail?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/docs/guides/is-it-safe-to-send-influencer-outreach-from-gmail](https://www.cheerful.ai/docs/guides/is-it-safe-to-send-influencer-outreach-from-gmail?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/docs/guides/reply-to-influencer-emails-automatically](https://www.cheerful.ai/docs/guides/reply-to-influencer-emails-automatically?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/features/outreach](https://www.cheerful.ai/features/outreach?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-outreach)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-outreach)

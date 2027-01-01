@@ -28,7 +28,7 @@ This skill tells you how to use the Cheerful MCP server well: which tool answers
 
 - The server URL is `https://mcp.cheerful.ai/mcp`. In an editor or agent that supports MCP, the user adds it as a remote HTTP server and finishes the Cheerful sign-in in the browser. There is no API key.
 - Each person connects their own Cheerful account. The assistant can access the same work that account can, including work a team has shared with it. Connecting does not give extra permissions.
-- Step-by-step guides for each app: https://www.cheerful.ai/docs/mcp/clients
+- Step-by-step guides for each app: https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=cheerful
 - Then carry on with the user's task using the other skills here, which work without an account: `influencer-discovery`, `influencer-outreach`, `influencer-gifting`, `influencer-gift-notes`, `influencer-brief-and-contract`, `ftc-influencer-disclosure`, `influencer-post-tracking`, `influencer-rate-negotiation`, `engagement-rate-calculator`.
 
 ## Decision tables
@@ -173,6 +173,6 @@ These orders apply only when the Cheerful tools are available.
 
 ## Sources
 
-- https://www.cheerful.ai/docs/mcp
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/docs/mcp](https://www.cheerful.ai/docs/mcp?utm_campaign=claude_skills&utm_content=cheerful)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=cheerful)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=cheerful)

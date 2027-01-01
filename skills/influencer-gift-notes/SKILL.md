@@ -105,7 +105,7 @@ Each option is checked against a short rule list: specific, no strings, at most 
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. You can connect Cheerful to Claude, ChatGPT or a compatible editor using your own account; the setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. You can connect Cheerful to Claude, ChatGPT or a compatible editor using your own account; the setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-gift-notes
 
 No connector tool writes or prints gift notes. Write the note yourself using the steps above.
 
@@ -121,6 +121,6 @@ No connector tool writes or prints gift notes. Write the note yourself using the
 
 ## Sources
 
-- https://www.cheerful.ai/blog/influencer-gifting-note-examples
-- https://www.cheerful.ai/docs/mcp/clients
-- https://www.cheerful.ai/docs/mcp/tools
+- [cheerful.ai/blog/influencer-gifting-note-examples](https://www.cheerful.ai/blog/influencer-gifting-note-examples?utm_campaign=claude_skills&utm_content=influencer-gift-notes)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-gift-notes)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-gift-notes)
