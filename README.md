@@ -40,60 +40,70 @@ Works with any agent that supports the open [Agent Skills](https://agentskills.i
 - **Best for:** brands and agencies building a creator shortlist from a brief.
 - **Key features:** turns a brief into a search by niche, platform, follower band, location and engagement; gives a search plan you can run by hand; vets the shortlist for fit and red flags and returns it as a table with a verdict per creator.
 - **Example prompt:** "Find 30 micro influencers in the US who post about vegan meal prep."
+- **Read it on the web:** [cheerful.ai/claude/influencer-discovery](https://www.cheerful.ai/claude/influencer-discovery?utm_campaign=claude_skills&utm_content=readme)
 
 ### influencer-outreach
 
 - **Best for:** anyone emailing creators from their own mailbox.
 - **Key features:** a first email under 150 words built around one real detail of the creator's work; a follow-up schedule that stops on any reply; a reply for each kind of answer; a safe daily sending pace for Gmail.
 - **Example prompt:** "Write an outreach email and two follow-ups for a skincare gifting campaign."
+- **Read it on the web:** [cheerful.ai/claude/influencer-outreach](https://www.cheerful.ai/claude/influencer-outreach?utm_campaign=claude_skills&utm_content=readme)
 
 ### influencer-gifting
 
 - **Best for:** planning a gifting, product seeding or PR package campaign from a unit count.
 - **Key features:** picks the campaign type; sizes the creator list from the units you can ship; a launch calendar counted back from the launch date; a PR package checklist; Shopify order steps; what to measure.
 - **Example prompt:** "Plan a product seeding campaign for our launch with 100 units."
+- **Read it on the web:** [cheerful.ai/claude/influencer-gifting](https://www.cheerful.ai/claude/influencer-gifting?utm_campaign=claude_skills&utm_content=readme)
 
 ### influencer-gift-notes
 
 - **Best for:** the card that travels with a gifted product, and the thank-you after a post.
 - **Key features:** two or three options of 40 to 80 words; names one real thing the creator made; says plainly that nothing is expected in return; checks each note against a short rule list.
 - **Example prompt:** "Write three gift note options for a candle brand, warm and short."
+- **Read it on the web:** [cheerful.ai/claude/influencer-gift-notes](https://www.cheerful.ai/claude/influencer-gift-notes?utm_campaign=claude_skills&utm_content=readme)
 
 ### influencer-brief-and-contract
 
 - **Best for:** paid collaborations that need a brief and an agreement.
 - **Key features:** a one-page creator brief in seven parts; the decisions to settle on usage rights, exclusivity, approvals, payment and disclosure; a nine-point contract checklist. Not legal advice.
 - **Example prompt:** "Draft a brief for two Reels and a Story, with usage rights."
+- **Read it on the web:** [cheerful.ai/claude/influencer-brief-and-contract](https://www.cheerful.ai/claude/influencer-brief-and-contract?utm_campaign=claude_skills&utm_content=readme)
 
 ### ftc-influencer-disclosure
 
 - **Best for:** checking a caption or post before it goes live.
 - **Key features:** decides whether the relationship needs a disclosure; checks placement for feed posts, Reels, Stories and live video; checks the wording; returns a verdict and a corrected caption. US rules only. Not legal advice.
 - **Example prompt:** "Does this caption need a disclosure? The product was a gift."
+- **Read it on the web:** [cheerful.ai/claude/ftc-influencer-disclosure](https://www.cheerful.ai/claude/ftc-influencer-disclosure?utm_campaign=claude_skills&utm_content=readme)
 
 ### influencer-post-tracking
 
 - **Best for:** finding out who posted and whether a gifting campaign paid off.
 - **Key features:** a tracking setup to put in place before the first box ships; what can be checked on each platform; a daily plan for Stories, which expire after 24 hours; a gifting ROI formula with its inputs; a who-posted report.
 - **Example prompt:** "How do I check which creators actually posted this month?"
+- **Read it on the web:** [cheerful.ai/claude/influencer-post-tracking](https://www.cheerful.ai/claude/influencer-post-tracking?utm_campaign=claude_skills&utm_content=readme)
 
 ### influencer-rate-negotiation
 
 - **Best for:** replying to a creator's rate card or quote.
 - **Key features:** what moves a fair rate; which offer type to use (product, product plus commission, or a flat fee); trading scope before price; a polite no that keeps the relationship. Method only: it carries no rate figures.
 - **Example prompt:** "A creator asked for a flat fee. Help me counter with product plus commission."
+- **Read it on the web:** [cheerful.ai/claude/influencer-rate-negotiation](https://www.cheerful.ai/claude/influencer-rate-negotiation?utm_campaign=claude_skills&utm_content=readme)
 
 ### engagement-rate-calculator
 
 - **Best for:** screening creators or judging your own posts.
 - **Key features:** the right formula for Instagram, TikTok and YouTube, by followers, reach or views; shows the working; uses the median over recent posts; reads Instagram results against a published benchmark for the follower band.
 - **Example prompt:** "Calculate engagement rate: 48,200 followers, 1,930 likes, 85 comments."
+- **Read it on the web:** [cheerful.ai/claude/engagement-rate-calculator](https://www.cheerful.ai/claude/engagement-rate-calculator?utm_campaign=claude_skills&utm_content=readme)
 
 ### cheerful
 
 - **Best for:** anyone using the Cheerful MCP server from an agent.
 - **Key features:** which tool answers which question; what spends credits and what changes data; the search traps (full country names, no apostrophes, the smart search country list); the order of calls for a campaign draft and launch preview.
 - **Example prompt:** "Who replied to my campaigns yesterday?"
+- **Read it on the web:** [cheerful.ai/claude/cheerful](https://www.cheerful.ai/claude/cheerful?utm_campaign=claude_skills&utm_content=readme)
 
 More prompts to paste: [claude-prompts-for-influencer-marketing.md](claude-prompts-for-influencer-marketing.md).
 
