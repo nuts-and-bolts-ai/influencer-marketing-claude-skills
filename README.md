@@ -1,6 +1,6 @@
 # Claude Skills for Influencer Marketing
 
-Open-source agent skills for influencer discovery, outreach, gifting and post tracking. By [Cheerful](https://www.cheerful.ai).
+Open-source agent skills for influencer discovery, outreach, gifting and post tracking. By [Cheerful](https://www.cheerful.ai/?utm_campaign=claude_skills&utm_content=readme).
 
 <!-- 30-second demo film or GIF goes here -->
 
@@ -136,7 +136,7 @@ Switched on per account:
 
 Nothing sends from the conversation. The agent drafts the campaign and calls `preview_campaign_launch`. The campaign goes out only when you click Confirm & send on the launch card. The agent cannot call `campaign_send` itself, and a typed "yes, send it" does not send.
 
-Setup guides for Claude, ChatGPT, Cursor, VS Code, Windsurf and Claude Code: [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients). Full tool reference: [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools).
+Setup guides for Claude, ChatGPT, Cursor, VS Code, Windsurf and Claude Code: [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=readme). Full tool reference: [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=readme).
 
 ## Does it help?
 
@@ -201,4 +201,4 @@ Issues and pull requests are welcome. Keep skills factual, sourced, and useful w
 
 ## License
 
-MIT. Built and maintained by [Cheerful](https://www.cheerful.ai), the AI operating system for influencer marketing.
+MIT. Built and maintained by [Cheerful](https://www.cheerful.ai/?utm_campaign=claude_skills&utm_content=readme), the AI operating system for influencer marketing.

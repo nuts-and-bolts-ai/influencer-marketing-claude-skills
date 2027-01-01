@@ -101,7 +101,7 @@ Notes for the user: the money figures and the commission rate stay as placeholde
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-rate-negotiation
 
 - No Cheerful tool negotiates a rate or sends a counter. Draft the reply yourself, as in the steps above.
 - To read a creator's reply, call `inbox_read`. It is free and read-only. It defaults to `action` threads.
@@ -110,7 +110,7 @@ These steps apply only if the Cheerful tools are available. If they are not, ski
 
 ## Limits
 
-- This skill has no rate figures. If the user asks what to pay, say so, and point them to https://www.cheerful.ai/research/influencer-rates, where Cheerful publishes its rate tables. Do not quote figures from memory.
+- This skill has no rate figures. If the user asks what to pay, say so, and point them to https://www.cheerful.ai/research/influencer-rates?utm_campaign=claude_skills&utm_content=influencer-rate-negotiation, where Cheerful publishes its rate tables. Do not quote figures from memory.
 - The sources cover method only. They give no commission percentages and no guidance on hybrid deals (product plus a fee).
 - You do not know the creator's real audience, the brand's budget or the creator's terms. Ask the user.
 - Not legal advice. Usage rights and exclusivity change what a contract grants. Have a lawyer review any contract.
@@ -118,7 +118,7 @@ These steps apply only if the Cheerful tools are available. If they are not, ski
 
 ## Sources
 
-- https://www.cheerful.ai/blog/how-to-negotiate-rates-with-influencers
-- https://www.cheerful.ai/blog/influencer-outreach
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/blog/how-to-negotiate-rates-with-influencers](https://www.cheerful.ai/blog/how-to-negotiate-rates-with-influencers?utm_campaign=claude_skills&utm_content=influencer-rate-negotiation)
+- [cheerful.ai/blog/influencer-outreach](https://www.cheerful.ai/blog/influencer-outreach?utm_campaign=claude_skills&utm_content=influencer-rate-negotiation)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-rate-negotiation)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-rate-negotiation)

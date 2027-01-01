@@ -117,7 +117,7 @@ Thanks to Larkspur Skin for sending me this for free. It sinks in fast, and that
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=ftc-influencer-disclosure
 
 1. Call `campaign_content` to read tracked posts and their captions, so each one can be checked with the steps above. Pass `campaign_id` for one campaign, or leave it out for every campaign. Pass `platform` to match the platform in the check.
 2. Check only the posts it returns. Treat `total` as the number of matching posts, not the number of rows shown, and say so if the page is partial.
@@ -138,6 +138,6 @@ These steps apply only if the Cheerful tools are available. If they are not, ski
 
 ## Sources
 
-- https://www.cheerful.ai/docs/guides/ftc-disclosure-rules-for-gifted-and-sponsored-posts
+- [cheerful.ai/docs/guides/ftc-disclosure-rules-for-gifted-and-sponsored-posts](https://www.cheerful.ai/docs/guides/ftc-disclosure-rules-for-gifted-and-sponsored-posts?utm_campaign=claude_skills&utm_content=ftc-influencer-disclosure)
 - https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
-- https://www.cheerful.ai/docs/mcp/tools
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=ftc-influencer-disclosure)

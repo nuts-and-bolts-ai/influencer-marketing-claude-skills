@@ -135,7 +135,7 @@ Harbor Oat Co., a US oat milk brand, launches a new vanilla flavor on 1 March. W
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-gifting
 
 1. **Say first that searching costs credits.** `creator_search` spends credits. Ask the user before you run it. Every other tool here is free.
 2. **Check Shopify.** Call `integration_status`. It only reports. Connecting Shopify happens in the Cheerful web app, and no tool can do it for you.
@@ -163,11 +163,11 @@ These steps apply only if the Cheerful tools are available. If they are not, ski
 
 ## Sources
 
-- https://www.cheerful.ai/blog/influencer-gifting-campaign-playbook
-- https://www.cheerful.ai/blog/product-seeding
-- https://www.cheerful.ai/blog/what-is-a-pr-package
-- https://www.cheerful.ai/blog/automate-influencer-gifting-with-shopify
-- https://www.cheerful.ai/blog/how-agencies-run-influencer-gifting-campaigns
-- https://www.cheerful.ai/gifting
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/blog/influencer-gifting-campaign-playbook](https://www.cheerful.ai/blog/influencer-gifting-campaign-playbook?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/blog/product-seeding](https://www.cheerful.ai/blog/product-seeding?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/blog/what-is-a-pr-package](https://www.cheerful.ai/blog/what-is-a-pr-package?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/blog/automate-influencer-gifting-with-shopify](https://www.cheerful.ai/blog/automate-influencer-gifting-with-shopify?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/blog/how-agencies-run-influencer-gifting-campaigns](https://www.cheerful.ai/blog/how-agencies-run-influencer-gifting-campaigns?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/gifting](https://www.cheerful.ai/gifting?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-gifting)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-gifting)

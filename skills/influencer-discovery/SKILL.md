@@ -135,7 +135,7 @@ Dropped before vetting: one account with 142,000 followers, outside the 10K to 5
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available; if they are not, skip the section, and the setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available; if they are not, skip the section, and the setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-discovery
 
 Before any search, tell the user that `creator_search` spends credits. `creator_profile`, `list_read` and `save_creators_to_list` are free. This skill never starts outreach or a campaign.
 
@@ -172,9 +172,9 @@ Before any search, tell the user that `creator_search` spends credits. `creator_
 
 ## Sources
 
-- https://www.cheerful.ai/docs/guides/where-does-cheerful-find-creators
-- https://www.cheerful.ai/blog/influencer-marketing-strategy
-- https://www.cheerful.ai/blog/how-to-find-influencers
-- https://www.cheerful.ai/blog/how-to-find-micro-influencers-with-ai
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/docs/guides/where-does-cheerful-find-creators](https://www.cheerful.ai/docs/guides/where-does-cheerful-find-creators?utm_campaign=claude_skills&utm_content=influencer-discovery)
+- [cheerful.ai/blog/influencer-marketing-strategy](https://www.cheerful.ai/blog/influencer-marketing-strategy?utm_campaign=claude_skills&utm_content=influencer-discovery)
+- [cheerful.ai/blog/how-to-find-influencers](https://www.cheerful.ai/blog/how-to-find-influencers?utm_campaign=claude_skills&utm_content=influencer-discovery)
+- [cheerful.ai/blog/how-to-find-micro-influencers-with-ai](https://www.cheerful.ai/blog/how-to-find-micro-influencers-with-ai?utm_campaign=claude_skills&utm_content=influencer-discovery)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-discovery)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-discovery)

@@ -30,7 +30,7 @@ Not legal advice. A lawyer should review any real contract before it is used.
 3. Draft the brief in the seven parts of the brief table. Keep it to one page. Link to the signed terms rather than repeating them. Save one copy per creator and replace the brackets with the agreed terms.
 4. Check the brief against the agreement. Dates, fee and rights must match the signed agreement. The brief explains the work; it is not the contract.
 5. Settle the decisions in the decisions table before writing the agreement. Creators quote usage, whitelisting and exclusivity as separate lines, so scope them before you ask for a price.
-6. Work through the nine-point contract checklist. For a long-form deal, add the paid usage or ambassador clauses. Clause numbers and "Schedule A" in this skill refer to the public template at https://www.cheerful.ai/blog/influencer-contract-template. If the user works from another template, match by topic, not by number.
+6. Work through the nine-point contract checklist. For a long-form deal, add the paid usage or ambassador clauses. Clause numbers and "Schedule A" in this skill refer to the public template at https://www.cheerful.ai/blog/influencer-contract-template?utm_campaign=claude_skills&utm_content=influencer-brief-and-contract. If the user works from another template, match by topic, not by number.
 7. Fill Schedule A from the agreed email thread. Search the document for "[" and check no placeholder is left. Send it for e-signature. Ship nothing and take no deposit until it is signed.
 8. If the brief changes after approval, send a separate request. Name the account, dates, territory, any cuts and the fee. Wait for both sides to agree before any spend. If shipment slips, move the draft and feedback dates together.
 
@@ -120,7 +120,7 @@ The template also covers honest claims, music and third-party rights, performanc
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-brief-and-contract
 
 No connector tool drafts creator briefs or contracts. The closest is `create_campaign_draft`, which sets up an outreach campaign, not a brief. It is free and switched on per account. If it is missing, say so and carry on with the steps above.
 
@@ -139,7 +139,7 @@ No connector tool drafts creator briefs or contracts. The closest is `create_cam
 
 ## Sources
 
-- https://www.cheerful.ai/blog/influencer-brief-template
-- https://www.cheerful.ai/blog/influencer-contract-template
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/blog/influencer-brief-template](https://www.cheerful.ai/blog/influencer-brief-template?utm_campaign=claude_skills&utm_content=influencer-brief-and-contract)
+- [cheerful.ai/blog/influencer-contract-template](https://www.cheerful.ai/blog/influencer-contract-template?utm_campaign=claude_skills&utm_content=influencer-brief-and-contract)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=influencer-brief-and-contract)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=influencer-brief-and-contract)

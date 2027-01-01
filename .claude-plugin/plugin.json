@@ -1,15 +1,15 @@
 {
   "name": "cheerful",
   "displayName": "Cheerful: Influencer Marketing Skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Claude skills for influencer marketing: discovery, outreach, gifting, briefs, FTC checks and post tracking, with the Cheerful connector.",
   "author": { "name": "Cheerful", "url": "https://www.cheerful.ai" },
-  "homepage": "https://www.cheerful.ai",
+  "homepage": "https://www.cheerful.ai/claude?utm_campaign=claude_skills&utm_content=plugin",
   "repository": "https://github.com/nuts-and-bolts-ai/influencer-marketing-claude-skills",
   "license": "MIT",
   "keywords": ["influencer-marketing", "influencer-outreach", "influencer-gifting", "product-seeding", "influencer-discovery", "creator-outreach", "ugc", "ftc-disclosure", "engagement-rate", "claude-skills"],
   "icon": "./logo.png",
-  "documentationUrl": "https://www.cheerful.ai/docs/mcp",
+  "documentationUrl": "https://www.cheerful.ai/docs/mcp?utm_campaign=claude_skills&utm_content=plugin",
   "supportUrl": "https://www.cheerful.ai/contact",
   "privacyPolicyUrl": "https://www.cheerful.ai/privacy",
   "termsOfServiceUrl": "https://www.cheerful.ai/terms"

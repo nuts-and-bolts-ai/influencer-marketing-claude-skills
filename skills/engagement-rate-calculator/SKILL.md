@@ -101,7 +101,7 @@ The user asks: screen @ember.kitchen (invented), Instagram, 30,000 followers. Th
 
 ## With Cheerful connected
 
-These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients
+These steps apply only if the Cheerful tools are available. If they are not, skip this section. The setup guide is https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=engagement-rate-calculator
 
 - No connector tool computes an engagement rate. `creator_profile` is the one to use: it is free and read-only, and returns followers, engagement, bio, recent posts and a public email if one exists.
 - Set `platform` to the platform where the handle was found. The default is instagram. A TikTok handle left on the default returns a different person's profile, with no error.
@@ -119,9 +119,9 @@ These steps apply only if the Cheerful tools are available. If they are not, ski
 
 ## Sources
 
-- https://www.cheerful.ai/tools/instagram-engagement-rate-calculator
-- https://www.cheerful.ai/tools/tiktok-engagement-rate-calculator
-- https://www.cheerful.ai/tools/youtube-engagement-rate-calculator
-- https://www.cheerful.ai/research/instagram-engagement-benchmarks
-- https://www.cheerful.ai/docs/mcp/tools
-- https://www.cheerful.ai/docs/mcp/clients
+- [cheerful.ai/tools/instagram-engagement-rate-calculator](https://www.cheerful.ai/tools/instagram-engagement-rate-calculator?utm_campaign=claude_skills&utm_content=engagement-rate-calculator)
+- [cheerful.ai/tools/tiktok-engagement-rate-calculator](https://www.cheerful.ai/tools/tiktok-engagement-rate-calculator?utm_campaign=claude_skills&utm_content=engagement-rate-calculator)
+- [cheerful.ai/tools/youtube-engagement-rate-calculator](https://www.cheerful.ai/tools/youtube-engagement-rate-calculator?utm_campaign=claude_skills&utm_content=engagement-rate-calculator)
+- [cheerful.ai/research/instagram-engagement-benchmarks](https://www.cheerful.ai/research/instagram-engagement-benchmarks?utm_campaign=claude_skills&utm_content=engagement-rate-calculator)
+- [cheerful.ai/docs/mcp/tools](https://www.cheerful.ai/docs/mcp/tools?utm_campaign=claude_skills&utm_content=engagement-rate-calculator)
+- [cheerful.ai/docs/mcp/clients](https://www.cheerful.ai/docs/mcp/clients?utm_campaign=claude_skills&utm_content=engagement-rate-calculator)
